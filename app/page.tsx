@@ -54,13 +54,13 @@ export default function Home() {
       <Features />
 
       <SectionDivider />
-      <FAQ />
-
-      <SectionDividerDiamond />
       <EnquiryForm />
 
       <SectionWave />
       <CTA />
+
+      <SectionDividerDiamond />
+      <FAQ />
 
       <Footer />
     </main>
