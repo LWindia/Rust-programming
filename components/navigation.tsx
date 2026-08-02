@@ -44,7 +44,7 @@ export function Navigation() {
         ))}
 
         <a
-          href="https://rzp.io/rzp/rust-programming26"
+          href="https://rzp.io/rzp/rust2"
           target="_blank"
           rel="noopener noreferrer"
           className="ml-2 rounded-full bg-[#D34516] px-5 py-2 text-[13px] font-semibold text-white transition-all duration-300 hover:bg-[#b83a12] hover:shadow-[0_4px_20px_-4px_rgba(211,69,22,0.4)]"
@@ -72,7 +72,7 @@ export function Navigation() {
         </div>
 
         <a
-          href="https://rzp.io/rzp/rust-programming26"
+          href="https://rzp.io/rzp/rust2"
           target="_blank"
           rel="noopener noreferrer"
           className="rounded-xl bg-[#D34516] px-3 py-1.5 text-[11px] font-semibold text-white shadow-[0_2px_12px_-2px_rgba(211,69,22,0.3)] transition-all duration-300 hover:bg-[#b83a12]"

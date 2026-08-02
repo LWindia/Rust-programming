@@ -49,7 +49,7 @@ export function Hero() {
             <Reveal delay={0.4}>
               <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row lg:justify-start">
                 <motion.a
-                  href="https://rzp.io/rzp/rust-programming26"
+                  href="https://rzp.io/rzp/rust2"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.02, y: -2 }}

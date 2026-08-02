@@ -133,7 +133,7 @@ export default function RootLayout({
                 price: '1900',
                 priceCurrency: 'INR',
                 availability: 'https://schema.org/InStock',
-                url: 'https://rzp.io/rzp/rust-programming26',
+                url: 'https://rzp.io/rzp/rust2',
               },
               courseMode: 'Online',
               numberOfCredits: 12,
